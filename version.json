@@ -1,11 +1,11 @@
 {
-  "version": "1.4.2",
-  "tag": "v1.4.2",
-  "asset": "LocalAssistant_Update_v1.4.2.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.2/LocalAssistant_Update_v1.4.2.exe",
-  "sha256": "db962f00b78f3ca8e6023dd6a96e5c1618d94ea2ccca27c2212689963bd873ba",
-  "size": 297813882,
-  "notes": "v1.4.2：新增国内镜像备用更新源（无需代理）：①GitHub API/主源失败时自动读取仓库根 version.json 镜像（jsDelivr / raw.githubusercontent / gh-proxy / ghproxy.net）；②更新包下载失败或已走镜像元数据时，自动按 gh-proxy.com → ghproxy.net → GitHub 主源顺序尝试，每个源都强制校验 SHA256，内容被改就拒绝；配置 update_use_mirrors=true、update_mirrors=[gh-proxy.com, ghproxy.net]，笔记本无代理更新自动走镜像。③延续 v1.4.1：修复 Everything 任务栏/托盘隐藏（show_in_taskbar=0 + quit_everything）、内置爱弥斯默认人设种子、语音等待开口12s/静音断句1.5s/最长录音25s、隧者 GitHub 自动更新（弹窗询问才安装，备份旧 exe）；不重发模型/TTS/曲库，保留云端 Key/账号/个人人设。",
+  "version": "1.4.3",
+  "tag": "v1.4.3",
+  "asset": "LocalAssistant_Update_v1.4.3.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.3/LocalAssistant_Update_v1.4.3.exe",
+  "sha256": "baec26acbe2dc08669c6c4d0f72268ce4a0d4563340a154abebae31534558292",
+  "size": 297824738,
+  "notes": "v1.4.3：①修复点确认卡片“允许”时闪弹搜索框：打包版 run_python 之前用 sys.executable（其实是 飞行雪绒.exe 自己）启动代码，导致副实例写 show.flag 弹出搜索框；改用隐藏运行环境 _maintenance/runtime/python/python.exe，找不到就报错不再启动主程序。②curl.exe 只读 HEAD/GET（-I/-m/-sS 等白名单参数 + 一个 http(s) URL，如 curl.exe -I -m 10 https://...）直接放行不再弹确认；-o/-d/-X/-T 等写文件/上传/危险参数仍拦截。③聊天窗自动滚到最底部：确认卡片/工具步骤/新消息/打开聊天窗都会跟随滚动条最新位置。④点允许/拒绝后收起误弹搜索框、保持聊天窗在前，处理过的确认卡折叠成一行，避免多张“是否允许”卡片占满对话。另含镜像更新源、Everything隐藏、内置爱弥斯人设、语音聆听时长12s/1.5s/25s、隧者自动更新（不重发模型/TTS/曲库，保留云端Key/账号/个人人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-30T23:16:37Z"
+  "published_at": "2026-12-30T23:26:46Z"
 }
