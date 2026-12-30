@@ -3,9 +3,9 @@
   "tag": "v1.4.3",
   "asset": "LocalAssistant_Update_v1.4.3.exe",
   "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.3/LocalAssistant_Update_v1.4.3.exe",
-  "sha256": "baec26acbe2dc08669c6c4d0f72268ce4a0d4563340a154abebae31534558292",
-  "size": 297824738,
-  "notes": "v1.4.3：①修复点确认卡片“允许”时闪弹搜索框：打包版 run_python 之前用 sys.executable（其实是 飞行雪绒.exe 自己）启动代码，导致副实例写 show.flag 弹出搜索框；改用隐藏运行环境 _maintenance/runtime/python/python.exe，找不到就报错不再启动主程序。②curl.exe 只读 HEAD/GET（-I/-m/-sS 等白名单参数 + 一个 http(s) URL，如 curl.exe -I -m 10 https://...）直接放行不再弹确认；-o/-d/-X/-T 等写文件/上传/危险参数仍拦截。③聊天窗自动滚到最底部：确认卡片/工具步骤/新消息/打开聊天窗都会跟随滚动条最新位置。④点允许/拒绝后收起误弹搜索框、保持聊天窗在前，处理过的确认卡折叠成一行，避免多张“是否允许”卡片占满对话。另含镜像更新源、Everything隐藏、内置爱弥斯人设、语音聆听时长12s/1.5s/25s、隧者自动更新（不重发模型/TTS/曲库，保留云端Key/账号/个人人设）。",
+  "sha256": "b3ff8d91440c1ed806aee6013564650041fa8db5583ffff05a7dd5bd37d1f503",
+  "size": 297831706,
+  "notes": "v1.4.3：①修复点确认“允许”弹搜索框：打包版 run_python 之前用 sys.executable（其实是 飞行雪绒.exe 自己）启动副实例写 show.flag；现改用 _maintenance/runtime/python/python.exe，找不到就报错不启动主程序。②curl.exe 只读 HEAD/GET（-I/-m/-sS 等白名单+一个 http(s) URL）直接放行，-o/-d/-X/-T 等仍拦截。③聊天窗确认卡片/工具步骤/新消息自动滚到最底部；点允许/拒绝收起误弹搜索框、保持聊天窗在前、旧确认卡折叠成一行。④Everything 更新后仍显示任务栏/托盘：原因是更新脚本改了 Everything.ini 但旧 Everything 进程还在用内存旧设置；现在 apply 脚本会结束旧 Everything，主程序也检测 ini 比进程新自动重启，确保隐藏生效。⑤修复语音“正在聆听”一闪而过：唤醒应答后 stream.abort() 把音频流关了，现补 stream.start() 重开；等开口12s/静音断句1.5s/最长录音25s生效。⑥界面显示版本号：聊天窗标题“小爱”旁 v1.4.3、设置窗口标题/底栏、托盘提示都有；含镜像更新源、内置爱弥斯人设、隧者自动更新（保留云端Key/账号/个人人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-30T23:26:46Z"
+  "published_at": "2026-12-30T23:31:14Z"
 }
