@@ -1,0 +1,11 @@
+{
+  "version": "1.4.2",
+  "tag": "v1.4.2",
+  "asset": "LocalAssistant_Update_v1.4.2.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.2/LocalAssistant_Update_v1.4.2.exe",
+  "sha256": "db962f00b78f3ca8e6023dd6a96e5c1618d94ea2ccca27c2212689963bd873ba",
+  "size": 297813882,
+  "notes": "v1.4.2：新增国内镜像备用更新源（无需代理）：①GitHub API/主源失败时自动读取仓库根 version.json 镜像（jsDelivr / raw.githubusercontent / gh-proxy / ghproxy.net）；②更新包下载失败或已走镜像元数据时，自动按 gh-proxy.com → ghproxy.net → GitHub 主源顺序尝试，每个源都强制校验 SHA256，内容被改就拒绝；配置 update_use_mirrors=true、update_mirrors=[gh-proxy.com, ghproxy.net]，笔记本无代理更新自动走镜像。③延续 v1.4.1：修复 Everything 任务栏/托盘隐藏（show_in_taskbar=0 + quit_everything）、内置爱弥斯默认人设种子、语音等待开口12s/静音断句1.5s/最长录音25s、隧者 GitHub 自动更新（弹窗询问才安装，备份旧 exe）；不重发模型/TTS/曲库，保留云端 Key/账号/个人人设。",
+  "min_version": "0.0.0",
+  "published_at": "2026-12-30T23:16:37Z"
+}
