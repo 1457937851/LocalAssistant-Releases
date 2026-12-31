@@ -1,11 +1,11 @@
 {
-  "version": "1.4.14",
-  "tag": "v1.4.14",
-  "asset": "LocalAssistant_Update_v1.4.14.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.14/LocalAssistant_Update_v1.4.14.exe",
-  "sha256": "bde5c09df08a323cb32905d6c7de36d19f9ed856dd157489e90378e9eddf3bb6",
-  "size": 351289689,
-  "notes": "v1.4.14：悬浮歌词设置完善——①可拖动+右下角拖拽缩放（大小/位置本地保存）；②透明度可调（15%~100%，设置滑条/右键菜单）；③字号可调（12~48px，窗口高度自适应不溢出）；④颜色默认跟随主题（浅色/深色/换皮肤自动更新），关闭跟随主题后可自定义颜色；⑤设置放在播放器与语音→歌词栏（显示悬浮歌词/颜色跟随主题/歌词颜色/透明度/字号），右键悬浮歌词也可调；含 v1.4.13 播放器内“词”开关、v1.4.12 内置音乐默认/任意音频/小爱内检查更新等全部功能（保留Key/账号/人设）。",
+  "version": "1.4.15",
+  "tag": "v1.4.15",
+  "asset": "LocalAssistant_Update_v1.4.15.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.15/LocalAssistant_Update_v1.4.15.exe",
+  "sha256": "0f6247460392c99ebfac3b843f9acae8927a9575a2856af95653d1a252b0fcda",
+  "size": 351289251,
+  "notes": "v1.4.15：修复自动/手动更新在 GitHub API 匿名限流(403)时被 jsDelivr 缓存旧 version.json 误导到旧版本的问题——镜像 version.json 顺序改为 raw.githubusercontent → gh-proxy.com/raw → ghproxy.net/raw → jsDelivr 兜底；含 v1.4.14 悬浮歌词可拖动/缩放/透明度/字号/颜色跟随主题（设置放歌词栏+右键菜单）、v1.4.13 播放器内词开关、v1.4.12 内置音乐默认/任意音频/小爱内手动检查更新等全部功能（保留Key/账号/人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-31T03:05:52Z"
+  "published_at": "2026-12-31T03:09:25Z"
 }
