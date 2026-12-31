@@ -1,11 +1,11 @@
 {
-  "version": "1.4.6",
-  "tag": "v1.4.6",
-  "asset": "LocalAssistant_Update_v1.4.6.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.6/LocalAssistant_Update_v1.4.6.exe",
-  "sha256": "20c3479b5ea056e5b5022322d15c4f5b12e7fa0b248a3647efd463c1b5b61b89",
-  "size": 351141360,
-  "notes": "v1.4.6：设置窗口同步新功能+清理老旧项——①快捷键与语音卡新增唤醒模型（检测到大号 vosk-model-cn-0.22 可选，台式机用）、智能等待开关、语音助手自动朗读/只走云端、声纹阈值；②系统卡新增自动检查 GitHub 更新；③播放器与语音卡更新 TTS 文案并新增 TTS 显存保护/最低可用显存/游戏跳过/预设回退开关；④清理废弃 theme 配置键、更新旧文案与帮助；⑤切换大小 Vosk 模型自动重载。大号 Vosk 仅台式安装，不含在笔记本更新包；延续 v1.4.5 桌宠跟随鼠标三处开关、v1.4.4 智能等待/声纹锁/TTS保护/预设语音等（保留云端Key/账号/个人人设）。",
+  "version": "1.4.7",
+  "tag": "v1.4.7",
+  "asset": "LocalAssistant_Update_v1.4.7.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.7/LocalAssistant_Update_v1.4.7.exe",
+  "sha256": "90eae6368f2870c332a427b4b197b21673e5e427e88bc6a6eec08bedf218ef83",
+  "size": 351149820,
+  "notes": "v1.4.7：①语音识别结果乱码/低置信度不再交给 AI 理解：Vosk 开启词级置信度，平均置信度 < voice_asr_min_conf(默认0.55) 或 空/单字乱码/重复字符/符号乱码 → 直接聊天气泡提示“没听清，请再说一遍～”+播预设 no_speech.wav，并自动继续听；最多重听2次后结束会话；设置→快捷键与语音新增“识别置信度阈值”。②修复说完要求还在聆听：持续说话阈值改为跟随环境底噪(max(70, rms*0.5, noise*1.45+15) 并EMA更新)，正常识别出完整句子立即按1.5s静音断句，不再因短句硬等2.5s；只有半句/未识别出文字才延长到2.5s。延续 v1.4.6 大号Vosk台式可切换（笔记本仅小号）、设置同步新功能、桌宠跟随鼠标三处开关、声纹锁(TTS显存不足播预设/任务完成啦等)、TTS显存保护、镜像自动更新（保留云端Key/账号/个人人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-31T00:48:40Z"
+  "published_at": "2026-12-31T01:09:17Z"
 }
