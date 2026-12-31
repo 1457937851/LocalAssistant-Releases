@@ -1,11 +1,11 @@
 {
-  "version": "1.4.4",
-  "tag": "v1.4.4",
-  "asset": "LocalAssistant_Update_v1.4.4.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.4/LocalAssistant_Update_v1.4.4.exe",
-  "sha256": "ef9ce74ae970b3a1d28fe3b2fc6351e264d89f004fbf20c3ad08d12c10f439bb",
-  "size": 351135934,
-  "notes": "v1.4.4：①语音智能等待：动态等开口15秒+底噪自适应；半句话（连接词/刚说几个字）自动延长静音断句到2.5秒，正常约1.5秒；②唤醒距离加强：软件增益默认2.0（防削波）+音量阈值180+底噪自适应，设置里新增唤醒灵敏度（标准/灵敏/很远）；③本地声纹锁：只识别已录入的御者音色才唤醒；设置里录入3段声音（存本机 %APPDATA%\\LocalAssistant\u000boiceprint，不上云），CAM++ 中文声纹 ONNX（27MB，CPU 推理不占显存，随包附带 kaldi_native_fbank）；未录入/缺模型自动放行；④TTS 显存/游戏保护：可用显存 < 1500MB 或游戏运行中跳过朗读，只显示文字；⑤TTS 被跳过/失败时播放预设短语音（用爱弥斯 TTS + 对应场景语气提示词预生成）：任务完成→“好啦，任务完成啦！”、失败→“唔……这次没做成，要再试一次吗？”、结束/确认→“好的！”、没听清/声纹提示等；预设音不占显存，播放时暂停麦克风；⑥唤醒词对应应答音（小爱同学/小爱小爱→我在/来啦；爱弥斯→嗯？我在/怎么了）；含 Everything隐藏、内置爱弥斯人设、镜像更新源、github自动更新（保留云端Key/账号/个人人设）。",
+  "version": "1.4.5",
+  "tag": "v1.4.5",
+  "asset": "LocalAssistant_Update_v1.4.5.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.5/LocalAssistant_Update_v1.4.5.exe",
+  "sha256": "484ee7e59e06c29cf6da29570cc1562bba13fd819962c17eddd7d9e2115645ae",
+  "size": 351135854,
+  "notes": "v1.4.5：桌宠“跟随鼠标”开关补齐到托盘右键菜单（设置→桌宠、右键桌宠、托盘菜单三处都能开关），关闭后立刻停止追鼠标回到自由游荡并保存 pet_follow；延续 v1.4.4：智能动态等待、唤醒增益/灵敏度、本地声纹锁（录入3段，CPU不占显存）、TTS 显存保护（<1500MB/游戏时跳过只显示文字）、TTS跳过播预设语音（任务完成/失败/好的，已生成审核）、唤醒词对应应答音、Everything隐藏、镜像自动更新（保留云端Key/账号/个人人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-31T00:37:15Z"
+  "published_at": "2026-12-31T00:43:02Z"
 }
