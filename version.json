@@ -1,11 +1,11 @@
 {
-  "version": "1.4.5",
-  "tag": "v1.4.5",
-  "asset": "LocalAssistant_Update_v1.4.5.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.5/LocalAssistant_Update_v1.4.5.exe",
-  "sha256": "484ee7e59e06c29cf6da29570cc1562bba13fd819962c17eddd7d9e2115645ae",
-  "size": 351135854,
-  "notes": "v1.4.5：桌宠“跟随鼠标”开关补齐到托盘右键菜单（设置→桌宠、右键桌宠、托盘菜单三处都能开关），关闭后立刻停止追鼠标回到自由游荡并保存 pet_follow；延续 v1.4.4：智能动态等待、唤醒增益/灵敏度、本地声纹锁（录入3段，CPU不占显存）、TTS 显存保护（<1500MB/游戏时跳过只显示文字）、TTS跳过播预设语音（任务完成/失败/好的，已生成审核）、唤醒词对应应答音、Everything隐藏、镜像自动更新（保留云端Key/账号/个人人设）。",
+  "version": "1.4.6",
+  "tag": "v1.4.6",
+  "asset": "LocalAssistant_Update_v1.4.6.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.6/LocalAssistant_Update_v1.4.6.exe",
+  "sha256": "20c3479b5ea056e5b5022322d15c4f5b12e7fa0b248a3647efd463c1b5b61b89",
+  "size": 351141360,
+  "notes": "v1.4.6：设置窗口同步新功能+清理老旧项——①快捷键与语音卡新增唤醒模型（检测到大号 vosk-model-cn-0.22 可选，台式机用）、智能等待开关、语音助手自动朗读/只走云端、声纹阈值；②系统卡新增自动检查 GitHub 更新；③播放器与语音卡更新 TTS 文案并新增 TTS 显存保护/最低可用显存/游戏跳过/预设回退开关；④清理废弃 theme 配置键、更新旧文案与帮助；⑤切换大小 Vosk 模型自动重载。大号 Vosk 仅台式安装，不含在笔记本更新包；延续 v1.4.5 桌宠跟随鼠标三处开关、v1.4.4 智能等待/声纹锁/TTS保护/预设语音等（保留云端Key/账号/个人人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-31T00:43:02Z"
+  "published_at": "2026-12-31T00:48:40Z"
 }
