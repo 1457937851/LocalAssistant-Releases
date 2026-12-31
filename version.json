@@ -1,11 +1,11 @@
 {
-  "version": "1.4.9",
-  "tag": "v1.4.9",
-  "asset": "LocalAssistant_Update_v1.4.9.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.9/LocalAssistant_Update_v1.4.9.exe",
-  "sha256": "bdc4d887db5864847334319dcbb309a2ceaf39aa8e51df545f040388f96a5168",
-  "size": 351217198,
-  "notes": "v1.4.9：①修复设置窗口打不开：ui.py 缺少 import os 导致 SettingsDialog 初始化 NameError；已补上并增加设置窗口实际实例化测试。②含 v1.4.8：回复里的“阿漂”用预生成 apiao.wav 拼接（爱弥斯亲近语气，避免语气诡异，预设缺失自动回退整句 TTS；设置→播放器与语音可开关）。③含 v1.4.7：语音识别乱码/低置信度(<0.55) 不再交给 AI，提示“没听清，请再说一遍～”+播预设 no_speech 并自动继续听（最多2次）；说完要求还在聆听修复（持续阈值跟随底噪+完整句子按1.5s收尾）。含 v1.4.6 设置同步/大号Vosk台式可切换（笔记本只小号）、v1.4.5桌宠跟随鼠标三处开关、v1.4.4声纹锁/智能等待/TTS显存保护/预设语音（保留云端Key/账号/个人人设）。",
+  "version": "1.4.10",
+  "tag": "v1.4.10",
+  "asset": "LocalAssistant_Update_v1.4.10.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.10/LocalAssistant_Update_v1.4.10.exe",
+  "sha256": "ed9ead85e1472bde9c825b1db6f823212d62659e79953c2abedcc05b7e7acf2e",
+  "size": 351222086,
+  "notes": "v1.4.10：修复“说完要求还在聆听/不识别说话”——高底噪(≥150)时旧阈值把环境噪声一直当成持续说话，VAD 拖到 25 秒才强行结束并累积一串乱文本。现改为语音峰值 speech_peak*0.22 + 底噪 noise*1.45+15 双阈值，并在唤醒监听循环维护长期环境底噪 _ambient_rms；合成语音+环境噪声 0/80/150/250/350 实测小/大 Vosk 均约 2.5~3.7s 正常收尾且识别正确。含 v1.4.9：修复设置打不开（缺 import os）、阿漂预设拼接、语音乱码/低置信度拦截重听；v1.4.6 设置同步/大号Vosk台式可切换（笔记本只小号）、桌宠跟随鼠标三处开关、声纹锁、TTS显存保护/预设语音（保留云端Key/账号/个人人设）。新增 test_v1410_vad 回归。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-31T01:15:28Z"
+  "published_at": "2026-12-31T01:23:27Z"
 }
