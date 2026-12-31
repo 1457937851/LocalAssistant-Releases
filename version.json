@@ -1,11 +1,11 @@
 {
-  "version": "1.4.10",
-  "tag": "v1.4.10",
-  "asset": "LocalAssistant_Update_v1.4.10.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.10/LocalAssistant_Update_v1.4.10.exe",
-  "sha256": "ed9ead85e1472bde9c825b1db6f823212d62659e79953c2abedcc05b7e7acf2e",
-  "size": 351222086,
-  "notes": "v1.4.10：修复“说完要求还在聆听/不识别说话”——高底噪(≥150)时旧阈值把环境噪声一直当成持续说话，VAD 拖到 25 秒才强行结束并累积一串乱文本。现改为语音峰值 speech_peak*0.22 + 底噪 noise*1.45+15 双阈值，并在唤醒监听循环维护长期环境底噪 _ambient_rms；合成语音+环境噪声 0/80/150/250/350 实测小/大 Vosk 均约 2.5~3.7s 正常收尾且识别正确。含 v1.4.9：修复设置打不开（缺 import os）、阿漂预设拼接、语音乱码/低置信度拦截重听；v1.4.6 设置同步/大号Vosk台式可切换（笔记本只小号）、桌宠跟随鼠标三处开关、声纹锁、TTS显存保护/预设语音（保留云端Key/账号/个人人设）。新增 test_v1410_vad 回归。",
+  "version": "1.4.11",
+  "tag": "v1.4.11",
+  "asset": "LocalAssistant_Update_v1.4.11.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.11/LocalAssistant_Update_v1.4.11.exe",
+  "sha256": "494e614220dc6d945b42f24ba4f839a3fa1afed5de3d82c610a55367452f81e6",
+  "size": 351224586,
+  "notes": "v1.4.11：修复大号 Vosk 模型（台式所选 vosk-model-cn-0.22）唤醒词无法触发——Vosk 大号模型不支持 runtime grammar（提示 Runtime graphs are not supported by this model）。现在唤醒词检测固定优先使用同目录/内置小号 vosk-model-small-cn-0.22 + grammar（快且稳定），命令识别仍用用户选择的模型（台式大号/笔记本小号）；切换模型自动重置；并补充 小艾同学/小艾小艾 等近音别名。含 v1.4.10 高底噪 VAD 收尾修复、v1.4.9 设置打不开/阿漂预设、v1.4.8/7 乱码重说等全部功能（保留云端Key/账号/个人人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-31T01:23:27Z"
+  "published_at": "2026-12-31T01:29:18Z"
 }
