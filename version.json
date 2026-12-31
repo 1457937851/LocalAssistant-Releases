@@ -1,11 +1,11 @@
 {
-  "version": "1.4.8",
-  "tag": "v1.4.8",
-  "asset": "LocalAssistant_Update_v1.4.8.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.8/LocalAssistant_Update_v1.4.8.exe",
-  "sha256": "4c11bd844003e4e05d7d9211f857d74d73d1a618ddf8b72e6af39a5924055c84",
-  "size": 351217674,
-  "notes": "v1.4.8：①回复里出现“阿漂”时不再每次现场合成，改为拆分句子：其余文本正常合成 + 插入预生成 assets/pet/voice/preset/apiao.wav（爱弥斯亲近语气，48k mono 16bit，已附审核文件），再拼成一个 wav；预设缺失自动回退整句 TTS；设置→播放器与语音可开关“阿漂用预生成音频拼接”。②含 v1.4.7：识别结果乱码/低置信度(< voice_asr_min_conf=0.55) 不乱理解、不交给 AI，直接提示“没听清，请再说一遍～”+播预设并继续听（最多2次）；说完要求还在聆听已修（持续阈值跟随底噪，完整句子按1.5s收尾，只有半句/未识别出文字才延到2.5s）。含 v1.4.6 设置同步/大号Vosk台式可切换（笔记本只小号）、v1.4.5桌宠跟随鼠标三处开关、v1.4.4声纹锁/TTS显存保护/预设语音等（保留云端Key/账号/个人人设）。",
+  "version": "1.4.9",
+  "tag": "v1.4.9",
+  "asset": "LocalAssistant_Update_v1.4.9.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.9/LocalAssistant_Update_v1.4.9.exe",
+  "sha256": "bdc4d887db5864847334319dcbb309a2ceaf39aa8e51df545f040388f96a5168",
+  "size": 351217198,
+  "notes": "v1.4.9：①修复设置窗口打不开：ui.py 缺少 import os 导致 SettingsDialog 初始化 NameError；已补上并增加设置窗口实际实例化测试。②含 v1.4.8：回复里的“阿漂”用预生成 apiao.wav 拼接（爱弥斯亲近语气，避免语气诡异，预设缺失自动回退整句 TTS；设置→播放器与语音可开关）。③含 v1.4.7：语音识别乱码/低置信度(<0.55) 不再交给 AI，提示“没听清，请再说一遍～”+播预设 no_speech 并自动继续听（最多2次）；说完要求还在聆听修复（持续阈值跟随底噪+完整句子按1.5s收尾）。含 v1.4.6 设置同步/大号Vosk台式可切换（笔记本只小号）、v1.4.5桌宠跟随鼠标三处开关、v1.4.4声纹锁/智能等待/TTS显存保护/预设语音（保留云端Key/账号/个人人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-31T01:12:43Z"
+  "published_at": "2026-12-31T01:15:28Z"
 }
