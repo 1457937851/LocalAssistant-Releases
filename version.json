@@ -1,11 +1,11 @@
 {
-  "version": "1.4.11",
-  "tag": "v1.4.11",
-  "asset": "LocalAssistant_Update_v1.4.11.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.11/LocalAssistant_Update_v1.4.11.exe",
-  "sha256": "494e614220dc6d945b42f24ba4f839a3fa1afed5de3d82c610a55367452f81e6",
-  "size": 351224586,
-  "notes": "v1.4.11：修复大号 Vosk 模型（台式所选 vosk-model-cn-0.22）唤醒词无法触发——Vosk 大号模型不支持 runtime grammar（提示 Runtime graphs are not supported by this model）。现在唤醒词检测固定优先使用同目录/内置小号 vosk-model-small-cn-0.22 + grammar（快且稳定），命令识别仍用用户选择的模型（台式大号/笔记本小号）；切换模型自动重置；并补充 小艾同学/小艾小艾 等近音别名。含 v1.4.10 高底噪 VAD 收尾修复、v1.4.9 设置打不开/阿漂预设、v1.4.8/7 乱码重说等全部功能（保留云端Key/账号/个人人设）。",
+  "version": "1.4.12",
+  "tag": "v1.4.12",
+  "asset": "LocalAssistant_Update_v1.4.12.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.12/LocalAssistant_Update_v1.4.12.exe",
+  "sha256": "e45965650a5668357c920c6455840bed4db557fd97678b9d05da5a73e025249c",
+  "size": 351274461,
+  "notes": "v1.4.12：音乐播放器完整化+小爱内检查更新——①说“打开音乐/打开播放器/小爱音乐播放器”打开内置小爱音乐；说“打开网易云音乐/QQ音乐/酷狗”仍开电脑软件；②任意音频文件（mp3/flac/wav/m4a/ogg/aac/wma/opus/aiff/ape）用内置播放器：open_item/快捷指令路由、play_local_path 歌单外直接播放；③小爱音乐注册为音频打开方式候选（HKCU ProgID/OpenWith/Capabilities），设置按钮“设为默认音乐播放器”打开 Windows 默认应用设置（Win10/11 禁止静默改默认）；④支持命令行 --play 与单实例 play_audio.flag，双击/文件关联音频直接用内置播放器播放；⑤桌面悬浮歌词 FloatingLyrics（可拖动/锁定/关闭，本地同目录 .lrc 或 music_lyrics 或网易云歌词，设置/右键/语音可开关）；⑥小爱内手动检查更新：设置→系统与界面「立即检查更新」、托盘菜单「检查更新」、对话/语音「检查更新」直接检查+下载+聊天确认安装，不用叫隧者/不耗云端；含之前全部修复（保留Key/账号/人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-31T01:29:18Z"
+  "published_at": "2026-12-31T02:32:19Z"
 }
