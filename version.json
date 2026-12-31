@@ -1,11 +1,11 @@
 {
-  "version": "1.4.7",
-  "tag": "v1.4.7",
-  "asset": "LocalAssistant_Update_v1.4.7.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.7/LocalAssistant_Update_v1.4.7.exe",
-  "sha256": "90eae6368f2870c332a427b4b197b21673e5e427e88bc6a6eec08bedf218ef83",
-  "size": 351149820,
-  "notes": "v1.4.7：①语音识别结果乱码/低置信度不再交给 AI 理解：Vosk 开启词级置信度，平均置信度 < voice_asr_min_conf(默认0.55) 或 空/单字乱码/重复字符/符号乱码 → 直接聊天气泡提示“没听清，请再说一遍～”+播预设 no_speech.wav，并自动继续听；最多重听2次后结束会话；设置→快捷键与语音新增“识别置信度阈值”。②修复说完要求还在聆听：持续说话阈值改为跟随环境底噪(max(70, rms*0.5, noise*1.45+15) 并EMA更新)，正常识别出完整句子立即按1.5s静音断句，不再因短句硬等2.5s；只有半句/未识别出文字才延长到2.5s。延续 v1.4.6 大号Vosk台式可切换（笔记本仅小号）、设置同步新功能、桌宠跟随鼠标三处开关、声纹锁(TTS显存不足播预设/任务完成啦等)、TTS显存保护、镜像自动更新（保留云端Key/账号/个人人设）。",
+  "version": "1.4.8",
+  "tag": "v1.4.8",
+  "asset": "LocalAssistant_Update_v1.4.8.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.8/LocalAssistant_Update_v1.4.8.exe",
+  "sha256": "4c11bd844003e4e05d7d9211f857d74d73d1a618ddf8b72e6af39a5924055c84",
+  "size": 351217674,
+  "notes": "v1.4.8：①回复里出现“阿漂”时不再每次现场合成，改为拆分句子：其余文本正常合成 + 插入预生成 assets/pet/voice/preset/apiao.wav（爱弥斯亲近语气，48k mono 16bit，已附审核文件），再拼成一个 wav；预设缺失自动回退整句 TTS；设置→播放器与语音可开关“阿漂用预生成音频拼接”。②含 v1.4.7：识别结果乱码/低置信度(< voice_asr_min_conf=0.55) 不乱理解、不交给 AI，直接提示“没听清，请再说一遍～”+播预设并继续听（最多2次）；说完要求还在聆听已修（持续阈值跟随底噪，完整句子按1.5s收尾，只有半句/未识别出文字才延到2.5s）。含 v1.4.6 设置同步/大号Vosk台式可切换（笔记本只小号）、v1.4.5桌宠跟随鼠标三处开关、v1.4.4声纹锁/TTS显存保护/预设语音等（保留云端Key/账号/个人人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-31T01:09:17Z"
+  "published_at": "2026-12-31T01:12:43Z"
 }
