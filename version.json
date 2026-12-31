@@ -1,11 +1,11 @@
 {
-  "version": "1.4.12",
-  "tag": "v1.4.12",
-  "asset": "LocalAssistant_Update_v1.4.12.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.12/LocalAssistant_Update_v1.4.12.exe",
-  "sha256": "e45965650a5668357c920c6455840bed4db557fd97678b9d05da5a73e025249c",
-  "size": 351274461,
-  "notes": "v1.4.12：音乐播放器完整化+小爱内检查更新——①说“打开音乐/打开播放器/小爱音乐播放器”打开内置小爱音乐；说“打开网易云音乐/QQ音乐/酷狗”仍开电脑软件；②任意音频文件（mp3/flac/wav/m4a/ogg/aac/wma/opus/aiff/ape）用内置播放器：open_item/快捷指令路由、play_local_path 歌单外直接播放；③小爱音乐注册为音频打开方式候选（HKCU ProgID/OpenWith/Capabilities），设置按钮“设为默认音乐播放器”打开 Windows 默认应用设置（Win10/11 禁止静默改默认）；④支持命令行 --play 与单实例 play_audio.flag，双击/文件关联音频直接用内置播放器播放；⑤桌面悬浮歌词 FloatingLyrics（可拖动/锁定/关闭，本地同目录 .lrc 或 music_lyrics 或网易云歌词，设置/右键/语音可开关）；⑥小爱内手动检查更新：设置→系统与界面「立即检查更新」、托盘菜单「检查更新」、对话/语音「检查更新」直接检查+下载+聊天确认安装，不用叫隧者/不耗云端；含之前全部修复（保留Key/账号/人设）。",
+  "version": "1.4.13",
+  "tag": "v1.4.13",
+  "asset": "LocalAssistant_Update_v1.4.13.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.13/LocalAssistant_Update_v1.4.13.exe",
+  "sha256": "127b2d400ee5dfd59769530f6f2d6c5536fd85d8e1695dc54954a7a8275d1858",
+  "size": 351276277,
+  "notes": "v1.4.13：小爱音乐展开播放器底部控制条新增“词”按钮（一键开关桌面悬浮歌词，状态与设置同步；显示已开启/已关闭提示），修复“歌词开关不在播放器里”的问题；含 v1.4.12 打开音乐内置/任意音频内置播放/默认播放器注册/小爱内手动检查更新及之前全部功能和修复（保留Key/账号/人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-31T02:32:19Z"
+  "published_at": "2026-12-31T02:39:36Z"
 }
