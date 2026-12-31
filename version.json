@@ -1,11 +1,11 @@
 {
-  "version": "1.4.13",
-  "tag": "v1.4.13",
-  "asset": "LocalAssistant_Update_v1.4.13.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.13/LocalAssistant_Update_v1.4.13.exe",
-  "sha256": "127b2d400ee5dfd59769530f6f2d6c5536fd85d8e1695dc54954a7a8275d1858",
-  "size": 351276277,
-  "notes": "v1.4.13：小爱音乐展开播放器底部控制条新增“词”按钮（一键开关桌面悬浮歌词，状态与设置同步；显示已开启/已关闭提示），修复“歌词开关不在播放器里”的问题；含 v1.4.12 打开音乐内置/任意音频内置播放/默认播放器注册/小爱内手动检查更新及之前全部功能和修复（保留Key/账号/人设）。",
+  "version": "1.4.14",
+  "tag": "v1.4.14",
+  "asset": "LocalAssistant_Update_v1.4.14.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.14/LocalAssistant_Update_v1.4.14.exe",
+  "sha256": "bde5c09df08a323cb32905d6c7de36d19f9ed856dd157489e90378e9eddf3bb6",
+  "size": 351289689,
+  "notes": "v1.4.14：悬浮歌词设置完善——①可拖动+右下角拖拽缩放（大小/位置本地保存）；②透明度可调（15%~100%，设置滑条/右键菜单）；③字号可调（12~48px，窗口高度自适应不溢出）；④颜色默认跟随主题（浅色/深色/换皮肤自动更新），关闭跟随主题后可自定义颜色；⑤设置放在播放器与语音→歌词栏（显示悬浮歌词/颜色跟随主题/歌词颜色/透明度/字号），右键悬浮歌词也可调；含 v1.4.13 播放器内“词”开关、v1.4.12 内置音乐默认/任意音频/小爱内检查更新等全部功能（保留Key/账号/人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-31T02:39:36Z"
+  "published_at": "2026-12-31T03:05:52Z"
 }
