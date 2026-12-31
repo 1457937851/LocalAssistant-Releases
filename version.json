@@ -1,11 +1,11 @@
 {
-  "version": "1.4.15",
-  "tag": "v1.4.15",
-  "asset": "LocalAssistant_Update_v1.4.15.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.15/LocalAssistant_Update_v1.4.15.exe",
-  "sha256": "0f6247460392c99ebfac3b843f9acae8927a9575a2856af95653d1a252b0fcda",
-  "size": 351289251,
-  "notes": "v1.4.15：修复自动/手动更新在 GitHub API 匿名限流(403)时被 jsDelivr 缓存旧 version.json 误导到旧版本的问题——镜像 version.json 顺序改为 raw.githubusercontent → gh-proxy.com/raw → ghproxy.net/raw → jsDelivr 兜底；含 v1.4.14 悬浮歌词可拖动/缩放/透明度/字号/颜色跟随主题（设置放歌词栏+右键菜单）、v1.4.13 播放器内词开关、v1.4.12 内置音乐默认/任意音频/小爱内手动检查更新等全部功能（保留Key/账号/人设）。",
+  "version": "1.4.16",
+  "tag": "v1.4.16",
+  "asset": "LocalAssistant_Update_v1.4.16.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.16/LocalAssistant_Update_v1.4.16.exe",
+  "sha256": "705f5a11582c0d7d1484c39d38c19e6048ca1f04c55193a137cf277ac0c1d08b",
+  "size": 351291646,
+  "notes": "v1.4.16：悬浮歌词完整设置打包——①默认小爱主题配色（当前句 accent 主色、下一句 accent2 辅色，跟随浅/深/皮肤），也允许关闭后自定义颜色；②透明度仅控制歌词背景底板 alpha（15%~100%），歌词文字保持不透明不受影响；③右下角整窗拖拽缩放（手柄三条斜线可见），整个歌词界面背景+文字一起缩放，位置/大小保存；④字号 12~48px；设置放在 设置→播放器与语音→歌词栏，悬浮歌词右键菜单也能调；含 v1.4.15 镜像旧缓存修复、v1.4.13播放器内词开关、v1.4.12内置音乐/任意音频/小爱内手动检查更新等全部功能（保留Key/账号/人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-31T03:09:25Z"
+  "published_at": "2026-12-31T03:23:46Z"
 }
