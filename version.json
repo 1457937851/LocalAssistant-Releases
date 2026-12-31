@@ -1,11 +1,11 @@
 {
-  "version": "1.4.3",
-  "tag": "v1.4.3",
-  "asset": "LocalAssistant_Update_v1.4.3.exe",
-  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.3/LocalAssistant_Update_v1.4.3.exe",
-  "sha256": "b3ff8d91440c1ed806aee6013564650041fa8db5583ffff05a7dd5bd37d1f503",
-  "size": 297831706,
-  "notes": "v1.4.3：①修复点确认“允许”弹搜索框：打包版 run_python 之前用 sys.executable（其实是 飞行雪绒.exe 自己）启动副实例写 show.flag；现改用 _maintenance/runtime/python/python.exe，找不到就报错不启动主程序。②curl.exe 只读 HEAD/GET（-I/-m/-sS 等白名单+一个 http(s) URL）直接放行，-o/-d/-X/-T 等仍拦截。③聊天窗确认卡片/工具步骤/新消息自动滚到最底部；点允许/拒绝收起误弹搜索框、保持聊天窗在前、旧确认卡折叠成一行。④Everything 更新后仍显示任务栏/托盘：原因是更新脚本改了 Everything.ini 但旧 Everything 进程还在用内存旧设置；现在 apply 脚本会结束旧 Everything，主程序也检测 ini 比进程新自动重启，确保隐藏生效。⑤修复语音“正在聆听”一闪而过：唤醒应答后 stream.abort() 把音频流关了，现补 stream.start() 重开；等开口12s/静音断句1.5s/最长录音25s生效。⑥界面显示版本号：聊天窗标题“小爱”旁 v1.4.3、设置窗口标题/底栏、托盘提示都有；含镜像更新源、内置爱弥斯人设、隧者自动更新（保留云端Key/账号/个人人设）。",
+  "version": "1.4.4",
+  "tag": "v1.4.4",
+  "asset": "LocalAssistant_Update_v1.4.4.exe",
+  "url": "https://github.com/1457937851/LocalAssistant-Releases/releases/download/v1.4.4/LocalAssistant_Update_v1.4.4.exe",
+  "sha256": "ef9ce74ae970b3a1d28fe3b2fc6351e264d89f004fbf20c3ad08d12c10f439bb",
+  "size": 351135934,
+  "notes": "v1.4.4：①语音智能等待：动态等开口15秒+底噪自适应；半句话（连接词/刚说几个字）自动延长静音断句到2.5秒，正常约1.5秒；②唤醒距离加强：软件增益默认2.0（防削波）+音量阈值180+底噪自适应，设置里新增唤醒灵敏度（标准/灵敏/很远）；③本地声纹锁：只识别已录入的御者音色才唤醒；设置里录入3段声音（存本机 %APPDATA%\\LocalAssistant\u000boiceprint，不上云），CAM++ 中文声纹 ONNX（27MB，CPU 推理不占显存，随包附带 kaldi_native_fbank）；未录入/缺模型自动放行；④TTS 显存/游戏保护：可用显存 < 1500MB 或游戏运行中跳过朗读，只显示文字；⑤TTS 被跳过/失败时播放预设短语音（用爱弥斯 TTS + 对应场景语气提示词预生成）：任务完成→“好啦，任务完成啦！”、失败→“唔……这次没做成，要再试一次吗？”、结束/确认→“好的！”、没听清/声纹提示等；预设音不占显存，播放时暂停麦克风；⑥唤醒词对应应答音（小爱同学/小爱小爱→我在/来啦；爱弥斯→嗯？我在/怎么了）；含 Everything隐藏、内置爱弥斯人设、镜像更新源、github自动更新（保留云端Key/账号/个人人设）。",
   "min_version": "0.0.0",
-  "published_at": "2026-12-30T23:31:14Z"
+  "published_at": "2026-12-31T00:37:15Z"
 }
